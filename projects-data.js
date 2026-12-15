@@ -10,12 +10,64 @@ window.PROJECT_CATEGORIES = [
 
 window.PROJECTS = [
   {
+    name: 'Vantry',
+    displayName: 'Vantry',
+    category: 'full-stack',
+    tags: ['Electron', 'TypeScript', 'WebSocket', 'SQLite', 'PostgreSQL', 'Turborepo'],
+    description: 'Laboratory PC fleet intelligence platform for academic institutions with Electron telemetry & SQLite offline queue, RFID tap-in/out ghost-session detection, hardware/software compliance audits, and threshold alerting.',
+    image: null,
+    featured: true,
+    year: '2026'
+  },
+  {
+    name: 'Spotfound',
+    displayName: 'SpotFound',
+    category: 'full-stack',
+    tags: ['React', 'Node.js', 'TypeScript', 'PostgreSQL', 'Gemini'],
+    description: 'Production campus Lost-and-Found platform with AI item matching, OCR ID extraction, anonymized real-time chat, Web Push notifications, indoor 3D campus maps, and Redis-cached masterlist lookups.',
+    image: null,
+    featured: true,
+    year: '2026'
+  },
+  {
+    name: 'Waypoint',
+    displayName: 'Waypoint',
+    category: 'devops-tools',
+    tags: ['Python', 'LangGraph', 'TypeScript', 'Next.js', 'Gemini'],
+    description: 'Autonomous LangGraph GitHub issue solver that indexes repositories via AST, plans multi-step fixes, writes and validates code inside a sandboxed workspace, and opens draft PRs for human review.',
+    image: null,
+    featured: true,
+    year: '2026'
+  },
+  {
+    name: 'Anchor',
+    displayName: 'Anchor',
+    category: 'ai-assistants',
+    tags: ['FastAPI', 'Pinecone', 'Gemini', 'Next.js', 'SQLite'],
+    description: 'Grounded RAG customer support agent and admin dashboard combining Pinecone Serverless dense search and BM25 hybrid retrieval (RRF), PII/injection guardrails, citation verification, and live evaluation telemetry.',
+    image: null,
+    featured: true,
+    year: '2026'
+  },
+  {
     name: 'Pulse',
+    displayName: 'Pulse Analytics',
     category: 'data-vision',
-    tags: ['FastAPI', 'Next.js', 'Gemini', 'SQL'],
-    description: 'Chat with spreadsheets and SQL databases in natural language to generate queries, dashboards, and business insights, with automated profiling, forecasting, and metric alerting.',
+    tags: ['FastAPI', 'Next.js', 'Gemini', 'PostgreSQL', 'SQL'],
+    description: 'Gemini-powered analytics platform enabling natural-language querying over spreadsheets and SQL databases with automated data profiling, interactive dashboards, forecasting, and metric alerting.',
     image: './pulse.png',
-    featured: true
+    featured: true,
+    year: '2026'
+  },
+  {
+    name: 'Loopcast',
+    displayName: 'Loopcast',
+    category: 'productivity',
+    tags: ['Python', 'LangGraph', 'React', 'TypeScript'],
+    description: 'Multi-agent AI social publishing engine featuring brand-voice guardrails, a human-in-the-loop approval queue, engagement heatmaps, and automated A/B hook simulation.',
+    image: null,
+    featured: true,
+    year: '2026'
   },
   {
     name: 'Blueprint',
@@ -23,7 +75,7 @@ window.PROJECTS = [
     tags: ['Next.js', 'TypeScript', 'Gemini Vision', 'Mermaid.js'],
     description: 'Upload an architecture diagram (digital or hand-drawn) and get structured feedback on scalability, reliability, and trade-offs, plus cost estimation, security auditing, and IaC generation.',
     image: './blueprint.png',
-    featured: true
+    featured: false
   },
   {
     name: 'Synthis',
@@ -31,7 +83,7 @@ window.PROJECTS = [
     tags: ['Python', 'FastAPI', 'Gemini', 'React'],
     description: 'AI research assistant that plans multi-query searches, retrieves and verifies web sources, and synthesizes grounded, cited reports.',
     image: './synthis.png',
-    featured: true
+    featured: false
   },
   {
     name: 'Debrief',
@@ -39,7 +91,7 @@ window.PROJECTS = [
     tags: ['Python', 'React', 'TypeScript', 'Gemini'],
     description: 'AI meeting intelligence platform with Gemini 2.5 audio transcription, grounded action-item and decision extraction with source traceability, and automated follow-up emails.',
     image: './debrief.png',
-    featured: true
+    featured: false
   },
   {
     name: 'Assay',
@@ -94,14 +146,6 @@ window.PROJECTS = [
     category: 'ai-assistants',
     tags: ['Python', 'TypeScript', 'React', 'MCP'],
     description: 'Memory-augmented AI platform with a knowledge graph, temporal decay, versioned rollback, semantic drift tracking, and signed cross-agent memory federation.',
-    image: null,
-    featured: false
-  },
-  {
-    name: 'Loopcast',
-    category: 'productivity',
-    tags: ['Python', 'LangGraph', 'React', 'TypeScript'],
-    description: 'AI social publishing platform: multi-agent content generation with brand-voice guardrails, a human approval queue, engagement heatmaps, and A/B hook simulation.',
     image: null,
     featured: false
   },
@@ -186,30 +230,6 @@ window.PROJECTS = [
     featured: false
   },
   {
-    name: 'Spotfound',
-    category: 'full-stack',
-    tags: ['React', 'Node.js', 'TypeScript', 'PostgreSQL'],
-    description: 'AI-augmented Lost & Found platform for academic institutions with AI item matching, OCR extraction, real-time chat, Web Push, and RPG gamification.',
-    image: null,
-    featured: false
-  },
-  {
-    name: 'Anchor',
-    category: 'ai-assistants',
-    tags: ['Python', 'TypeScript', 'Next.js', 'OpenAI'],
-    description: 'Production-grade RAG customer support agent with hybrid dense + BM25 retrieval, cross-encoder reranking, grounded citations, multi-turn memory, and sentiment analysis.',
-    image: null,
-    featured: false
-  },
-  {
-    name: 'Waypoint',
-    category: 'devops-tools',
-    tags: ['Python', 'TypeScript', 'Next.js', 'Gemini'],
-    description: 'Autonomous GitHub issue solver: reads an issue, plans, writes code in a sandboxed workspace, and opens a draft PR for human review, backed by AST codebase indexing.',
-    image: null,
-    featured: false
-  },
-  {
     name: 'Vet',
     category: 'devops-tools',
     tags: ['Python', 'TypeScript', 'Next.js', 'Gemini'],
@@ -246,14 +266,6 @@ window.PROJECTS = [
     category: 'productivity',
     tags: ['TypeScript', 'Next.js', 'LangChain', 'Gemini'],
     description: 'AI calendar and planning system using LangChain + Gemini for natural-language scheduling, chronotype-aware energy planning, and automatic conflict detection.',
-    image: null,
-    featured: false
-  },
-  {
-    name: 'Vantry',
-    category: 'full-stack',
-    tags: ['Electron', 'TypeScript', 'WebSocket', 'PostgreSQL'],
-    description: 'Lab PC fleet monitoring for academic institutions with RFID tap-in/out occupancy tracking, real-time telemetry dashboards, threshold alerting, and security posture monitoring.',
     image: null,
     featured: false
   },

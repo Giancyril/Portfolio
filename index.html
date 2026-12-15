@@ -4,16 +4,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gian Cyril Mijares | Full Stack & AI Agent Developer</title>
+    <title>Gian Cyril — Full-Stack AI Developer</title>
     <meta name="description"
-        content="Portfolio of Gian Cyril Mijares - Full Stack & AI Agent Developer building dependable web apps, AI agent systems, and modern digital platforms.">
+        content="Portfolio of Gian Cyril Mijares — Full-Stack & AI Engineer building scalable web applications, RAG pipelines, and LangGraph agentic systems.">
 
     <!-- Fonts & Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
 
     <!-- Primary Stylesheet -->
@@ -21,525 +21,575 @@
 </head>
 
 <body>
-    <!-- Navigation Bar -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <a href="#home" class="nav-logo">
-                <span class="logo-text">Gian Cyril</span>
+    <!-- Sticky Minimal Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="nav-wordmark" aria-label="Gian Cyril Home">
+                Gian Cyril
             </a>
 
-            <ul class="nav-menu">
-                <li><a href="#home" class="nav-link active">Home</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
+            <nav aria-label="Primary navigation">
+                <ul class="nav-menu">
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
 
             <div class="nav-controls">
-                <a href="Resume.png" target="_blank" class="btn-resume">
-                    <i class="fa-solid fa-file-arrow-down"></i> Resume
+                <a href="Resume.png" target="_blank" rel="noopener noreferrer" class="btn-pill-ivory">
+                    <span>Resume</span>
                 </a>
-                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
-                    <i id="theme-icon" class="fa-regular fa-sun"></i>
-                </button>
-                <button id="mobile-menu-toggle" class="mobile-menu-btn" aria-label="Toggle Mobile Menu">
-                    <i class="fa-solid fa-bars"></i>
+                <button id="mobile-menu-toggle" class="mobile-menu-btn" aria-label="Open navigation menu"
+                    aria-expanded="false" aria-controls="mobileNavDrawer">
+                    <i class="fa-solid fa-bars" aria-hidden="true"></i>
                 </button>
             </div>
         </div>
-    </nav>
+    </header>
 
-    <!-- Mobile Drawer Overlay -->
+    <!-- Mobile Navigation Drawer -->
     <div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
-    <div class="mobile-nav-drawer" id="mobileNavDrawer">
-        <div>
+    <aside class="mobile-nav-drawer" id="mobileNavDrawer" aria-label="Mobile navigation">
+        <div class="mobile-drawer-top">
             <div class="mobile-drawer-header">
-                <div class="nav-logo">
-                    <span class="logo-text">Gian Cyril</span>
-                </div>
-                <button class="mobile-drawer-close" id="mobileDrawerClose">
-                    <i class="fa-solid fa-xmark"></i>
+                <span class="nav-wordmark nav-wordmark--sm">Gian Cyril</span>
+                <button class="mobile-drawer-close" id="mobileDrawerClose" aria-label="Close navigation menu">
+                    <i class="fa-solid fa-xmark" aria-hidden="true"></i>
                 </button>
             </div>
             <ul class="mobile-nav-menu">
-                <li><a href="#home" class="mobile-nav-link active"><i class="fa-solid fa-house"></i> Home</a></li>
-                <li><a href="#projects" class="mobile-nav-link"><i class="fa-solid fa-folder-open"></i> Projects</a>
-                </li>
-                <li><a href="#about" class="mobile-nav-link"><i class="fa-solid fa-user"></i> About</a></li>
-                <li><a href="#skills" class="mobile-nav-link"><i class="fa-solid fa-layer-group"></i> Skills</a></li>
-                <li><a href="#contact" class="mobile-nav-link"><i class="fa-solid fa-paper-plane"></i> Contact</a></li>
+                <li><a href="#home" class="mobile-nav-link active"><span class="mono-idx">00</span> Home</a></li>
+                <li><a href="#projects" class="mobile-nav-link"><span class="mono-idx">01</span> Projects</a></li>
+                <li><a href="#about" class="mobile-nav-link"><span class="mono-idx">02</span> About</a></li>
+                <li><a href="#skills" class="mobile-nav-link"><span class="mono-idx">03</span> Skills</a></li>
+                <li><a href="#experience" class="mobile-nav-link"><span class="mono-idx">04</span> Experience</a></li>
+                <li><a href="#contact" class="mobile-nav-link"><span class="mono-idx">05</span> Contact</a></li>
             </ul>
         </div>
-        <div>
-            <a href="Resume.png" target="_blank" class="btn-primary" style="width: 100%;">
-                <i class="fa-solid fa-file-arrow-down"></i> View Resume
+        <div class="mobile-drawer-footer">
+            <a href="Resume.png" target="_blank" rel="noopener noreferrer" class="btn-pill-ivory btn-block">
+                <span>View Resume</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
             </a>
         </div>
-    </div>
+    </aside>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="container hero-container">
-            <div class="hero-content">
-                <div class="hero-tagline-wrap">
-                    <span class="hero-tagline" id="heroTagline">Full Stack Developer</span>
-                </div>
-                <h1 class="hero-title">
-                    Hello, I'm <span class="gradient-text">Gian Cyril</span>
-                </h1>
-                <p class="bio-text">
-                    Full Stack &amp; AI Agent Developer building web apps with React, Next.js, TypeScript, FastAPI,
-                    and Python. I ship production-grade AI systems RAG pipelines, agentic workflows, and LLM
-                    integrations alongside clean, reliable full-stack products.
-                </p>
-
-                <!-- Quick Stats Strip -->
-                <div class="hero-stats">
-                    <div class="stat-item">
-                        <span class="stat-number">3+</span>
-                        <span class="stat-label">Years Experience</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-number">50+</span>
-                        <span class="stat-label">Projects Built</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-number">100%</span>
-                        <span class="stat-label">Craft & Quality</span>
-                    </div>
-                </div>
-
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn-primary">
-                        <i class="fa-solid fa-compass"></i> View My Work
-                    </a>
-                    <a href="#contact" class="btn-secondary">
-                        <i class="fa-regular fa-paper-plane"></i> Let's Connect
-                    </a>
-                </div>
-            </div>
-
-            <div class="hero-visual">
-                <div class="hero-image-wrapper">
-                    <img src="./hero.png" alt="Gian Cyril Profile Photo" class="hero-image">
-                </div>
-
-                <!-- Floating Tech Pills -->
-                <div class="floating-chip chip-1">
-                    <i class="fa-solid fa-code" style="color: #6366F1;"></i> Full-Stack Dev
-                </div>
-                <div class="floating-chip chip-2">
-                    <i class="fa-solid fa-pencil" style="color: #8B5CF6;"></i> Concept Artist
-                </div>
-                <div class="floating-chip chip-3">
-                    <i class="fa-solid fa-palette" style="color: #06B6D4;"></i> UI/UX Designer
-                </div>
-            </div>
-        </div>
-
-        <a href="#projects" class="scroll-indicator" aria-label="Scroll to projects">
-            <span>Explore Work</span>
-            <i class="fa-solid fa-chevron-down"></i>
-        </a>
-    </section>
-
-    <!-- Projects Section -->
-    <section class="projects" id="projects">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Selected <span class="gradient-text">Projects</span></h2>
-                <p class="section-subtitle">Browse everything I've built. Filter by category.</p>
-            </div>
-
-            <div class="project-tabs" id="projectTabs" role="tablist" aria-label="Project categories"></div>
-            <div class="projects-grid" id="projectsGrid" role="tabpanel" aria-live="polite"></div>
-            <noscript>
-                <p class="section-subtitle">Enable JavaScript to browse projects, or visit my <a
-                        href="https://github.com/Giancyril?tab=repositories">GitHub</a>.</p>
-            </noscript>
-            <div class="projects-actions">
-                <button class="btn-secondary" id="projectsShowMore" type="button" hidden></button>
-                <a href="https://github.com/Giancyril?tab=repositories" target="_blank" rel="noopener noreferrer"
-                    class="btn-primary">
-                    <i class="fa-brands fa-github"></i> View All Projects on GitHub
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section class="about" id="about">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">What I <span class="gradient-text">Do</span></h2>
-                <p class="section-subtitle">Full Stack development, AI agent systems, and production-ready software
-                    built to last.
-                </p>
-            </div>
-
-            <div class="about-intro">
-                <div class="about-text">
-                    <p>
-                        I'm a Full Stack Developer with a BS in Information Technology from Northern Bukidnon State
-                        College, building web apps with React, Next.js, TypeScript, Node.js, FastAPI, Python, and
-                        PostgreSQL. I've shipped production systems including Spotfound, a lost-and-found
-                        platform used by real students and staff and focus on reliable, user-centered features.
-                    </p>
-                    <p>
-                        My experience spans retrieval-augmented generation (RAG), LLM APIs, function calling, and
-                        human-approval safeguards. I validate changes with automated testing and GitHub Actions CI to
-                        reduce regressions and support stable releases.
-                    </p>
-                </div>
-
-                <!-- Skill Progress Bars -->
-                <ul class="skill-progress-list">
-                    <li>
-                        <div class="skill-progress-label">
-                            <p><i class="fa-solid fa-code" style="color: #8B5CF6;"></i> Full-Stack Development</p>
-                            <span>92%</span>
+    <main>
+        <!-- Split-Column Editorial Hero -->
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <!-- Left Column (Cols 1-5): Framed Portrait + Rotating SVG Stamp -->
+                <div class="hero-portrait-col">
+                    <div class="portrait-stage">
+                        <div class="portrait-frame">
+                            <img src="./hero.png" alt="Gian Cyril Mijares portrait" class="portrait-img">
                         </div>
-                        <div class="skill-progress-track">
-                            <div class="skill-progress-fill fill-purple" data-width="92%"></div>
+
+                        <!-- Rotating Circular Text Stamp -->
+                        <div class="rotating-stamp" aria-hidden="true">
+                            <svg viewBox="0 0 110 110" class="rotating-stamp-svg">
+                                <defs>
+                                    <path id="stampCirclePath"
+                                        d="M 55, 55 m -44, 0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0" />
+                                </defs>
+                                <text class="rotating-stamp-text">
+                                    <textPath href="#stampCirclePath" startOffset="0%">CREATING SINCE 2023 &bull;
+                                    </textPath>
+                                </text>
+                                <text class="rotating-stamp-text">
+                                    <textPath href="#stampCirclePath" startOffset="50%">CREATING SINCE 2023 &bull;
+                                    </textPath>
+                                </text>
+                            </svg>
                         </div>
-                    </li>
-                    <li>
-                        <div class="skill-progress-label">
-                            <p><i class="fa-solid fa-wand-magic-sparkles" style="color: #3B82F6;"></i> AI & LLM
-                                Integration</p>
-                            <span>88%</span>
-                        </div>
-                        <div class="skill-progress-track">
-                            <div class="skill-progress-fill fill-blue" data-width="88%"></div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="skill-progress-label">
-                            <p><i class="fa-solid fa-palette" style="color: #10B981;"></i> UI/UX & Product Design</p>
-                            <span>85%</span>
-                        </div>
-                        <div class="skill-progress-track">
-                            <div class="skill-progress-fill fill-green" data-width="85%"></div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="skill-progress-label">
-                            <p><i class="fa-solid fa-pen-nib" style="color: #F43F5E;"></i> Character & Visual Art</p>
-                            <span>89%</span>
-                        </div>
-                        <div class="skill-progress-track">
-                            <div class="skill-progress-fill fill-rose" data-width="89%"></div>
-                        </div>
-                    </li>
-                </ul>
-            </div>
-
-            <!-- Specialty Cards Grid -->
-            <div class="experience-grid">
-                <div class="experience-card">
-                    <div class="card-icon-wrap">
-                        <i class="fa-solid fa-laptop-code"></i>
-                    </div>
-                    <h3 class="card-title">Full Stack Developer</h3>
-                    <div class="card-content">
-                        <p>React, Next.js, TypeScript, Node.js, FastAPI, and Python. Clean architecture, RESTful API
-                            design, PostgreSQL schemas, and shipping production systems used by real users.</p>
-                    </div>
-                    <div class="card-footer-badge">
-                        <i class="fa-solid fa-graduation-cap"></i> BSIT Graduate | 4+ Years Dev
                     </div>
                 </div>
 
-                <div class="experience-card">
-                    <div class="card-icon-wrap">
-                        <i class="fa-solid fa-robot"></i>
-                    </div>
-                    <h3 class="card-title">AI Agent Developer</h3>
-                    <div class="card-content">
-                        <p>RAG pipelines, LangGraph agents, LLM function calling, hallucination guardrails, and
-                            human-approval gates using Gemini, Claude, and OpenAI APIs.</p>
-                    </div>
-                    <br>
-                    <div class="card-footer-badge">
-                        <i class="fa-solid fa-flask"></i> Automated Test Suites &amp; CI Pipelines
-                    </div>
-                </div>
+                <!-- Right Column (Cols 6-12): Editorial Typography & Metric Strip -->
+                <div class="hero-editorial-col">
+                    <p class="hero-eyebrow">CAGAYAN DE ORO, PH &bull; AVAILABLE FOR REMOTE ROLES</p>
 
-                <div class="experience-card">
-                    <div class="card-icon-wrap">
-                        <i class="fa-solid fa-shield-halved"></i>
-                    </div>
-                    <h3 class="card-title">Secure Backend Systems</h3>
-                    <div class="card-content">
-                        <p>JWT refresh-token rotation, Argon2id hashing, CSRF protection, rate limiting, and automated
-                            adversarial security test suites baked into production apps.</p>
-                    </div>
-                    <br>
-                    <div class="card-footer-badge">
-                        <i class="fa-solid fa-lock"></i> 65+ Public Repos on GitHub
-                    </div>
-                </div>
-            </div>
+                    <h1 class="hero-headline">
+                        <span>FULL-STACK <br> AI DEVELOPER</span>
+                    </h1>
 
-        </div>
-    </section>
+                    <p class="hero-subtitle">SOFTWARE ENGINEERING &amp; AGENTIC AI SYSTEMS</p>
 
-    <!-- Skills Section -->
-    <section class="skills" id="skills">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Skills & <span class="gradient-text">Technologies</span></h2>
-                <p class="section-subtitle">Core languages, frameworks, and creative design tools I build with.</p>
-            </div>
-
-
-            <div class="skills-grid">
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/html5.svg" alt="HTML5 Icon">
-                    <span class="skill-name">HTML5</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/css.svg" alt="CSS3 Icon">
-                    <span class="skill-name">CSS3</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/javascript.svg" alt="JavaScript Icon">
-                    <span class="skill-name">JavaScript</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/typescript.svg" alt="TypeScript Icon">
-                    <span class="skill-name">TypeScript</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/python.png" alt="Python Icon">
-                    <span class="skill-name">Python</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/php.svg" alt="PHP Icon">
-                    <span class="skill-name">PHP</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/dart.png" alt="Dart Icon">
-                    <span class="skill-name">Dart</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/flutter.png" alt="Flutter Icon">
-                    <span class="skill-name">Flutter</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/react.svg" alt="React Icon">
-                    <span class="skill-name">React</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/nextdotjs.svg" alt="Next.js Icon">
-                    <span class="skill-name">Next.js</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/tailwindcss.png" alt="Tailwind CSS Icon">
-                    <span class="skill-name">Tailwind CSS</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/nodedotjs.svg" alt="Node.js Icon">
-                    <span class="skill-name">Node.js</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/express.png" alt="Express.js Icon">
-                    <span class="skill-name">Express.js</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/fastapi.png" alt="FastAPI Icon">
-                    <span class="skill-name">FastAPI</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/laravel.png" alt="Laravel Icon">
-                    <span class="skill-name">Laravel</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/electron.png" alt="Electron Icon">
-                    <span class="skill-name">Electron</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/redux.png" alt="Redux Icon">
-                    <span class="skill-name">Redux</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/postgresql.svg" alt="PostgreSQL Icon">
-                    <span class="skill-name">PostgreSQL</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/mysql.svg" alt="MySQL Icon">
-                    <span class="skill-name">MySQL</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/prisma.png" alt="Prisma Icon">
-                    <span class="skill-name">Prisma</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/supabase.png" alt="Supabase Icon">
-                    <span class="skill-name">Supabase</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/chartdotjs.png" alt="Chart.js Icon">
-                    <span class="skill-name">Chart.js</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/git.svg" alt="Git Icon">
-                    <span class="skill-name">Git & GitHub</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/figma.svg" alt="Figma Icon">
-                    <span class="skill-name">Figma</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/canva.png" alt="Canva Icon">
-                    <span class="skill-name">Canva</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/go.svg" alt="Go Icon">
-                    <span class="skill-name">Go</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/redis.svg" alt="Redis Icon">
-                    <span class="skill-name">Redis</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/docker.svg" alt="Docker Icon">
-                    <span class="skill-name">Docker</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/kubernetes.svg" alt="Kubernetes Icon">
-                    <span class="skill-name">Kubernetes</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/githubactions.svg" alt="GitHub Actions Icon">
-                    <span class="skill-name">GitHub Actions</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/amazonwebservices.svg" alt="AWS Icon">
-                    <span class="skill-name">AWS</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/pytorch.svg" alt="PyTorch Icon">
-                    <span class="skill-name">PyTorch</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/scikitlearn.svg" alt="Scikit-learn Icon">
-                    <span class="skill-name">Scikit-learn</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/langchain.png" alt="LangChain Icon">
-                    <span class="skill-name">LangChain</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/streamlit.svg" alt="Streamlit Icon">
-                    <span class="skill-name">Streamlit</span>
-                </div>
-                <div class="skill-item">
-                    <img class="skill-icon-img" src="./img/elasticsearch.svg" alt="Elasticsearch Icon">
-                    <span class="skill-name">Elasticsearch</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
-                <p class="section-subtitle">Have a project idea, collaboration, or opportunity? Drop a message
-                    below!
-                </p>
-            </div>
-
-            <div class="contact-grid">
-                <!-- Contact Info Card -->
-                <div class="contact-info-card">
-                    <div>
-                        <h3 class="contact-info-title">Get in Touch</h3>
-                        <p class="contact-info-text">
-                            I am open to full-time roles, freelance projects, and software collaborations. Feel
-                            free to
-                            reach out via email or social links.
+                    <!-- Editorial Divider Bar -->
+                    <div class="hero-divider-bar">
+                        <span class="serif-stamp">&copy;2026</span>
+                        <p class="hero-positioning">
+                            Building scalable web apps &amp; RAG workflows for remote teams.
                         </p>
                     </div>
 
-                    <div>
-                        <span style="font-size: 0.85rem; color: var(--text-muted); font-weight: 600;">DIRECT
-                            EMAIL</span>
-                        <div class="copy-email-box">
-                            <span class="email-address" id="emailAddress">mijaresgiancyril@gmail.com</span>
-                            <button class="btn-copy-email" id="copyEmailBtn">
-                                <i class="fa-regular fa-copy"></i> Copy
-                            </button>
+                    <!-- 4-Column Metric Row -->
+                    <div class="hero-metrics" aria-label="Engineering metrics">
+                        <div class="metric-item">
+                            <span class="metric-serif">3+</span>
+                            <span class="metric-caption">Years shipping web &amp; AI software</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-serif">15+</span>
+                            <span class="metric-caption">Core technologies &amp; cloud tools</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-serif">8+</span>
+                            <span class="metric-caption">Production AI &amp; full-stack apps</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-serif">100%</span>
+                            <span class="metric-caption">End-to-end delivery &amp; craft</span>
                         </div>
                     </div>
 
-                    <div>
-                        <span
-                            style="font-size: 0.85rem; color: var(--text-muted); font-weight: 600; display: block; margin-bottom: 0.8rem;">SOCIAL
-                            PLATFORMS</span>
-                        <div class="social-links-list">
-                            <a href="https://github.com/Giancyril" target="_blank" class="social-link-item">
-                                <div class="social-link-left">
-                                    <i class="fa-brands fa-github"></i>
-                                    <span>GitHub</span>
-                                </div>
-                                <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.8rem;"></i>
-                            </a>
-                            <a href="mailto:mijaresgiancyril@gmail.com" class="social-link-item">
-                                <div class="social-link-left">
-                                    <i class="fa-solid fa-envelope"></i>
-                                    <span>Email Me</span>
-                                </div>
-                                <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.8rem;"></i>
-                            </a>
-                            <div class="social-link-item">
-                                <div class="social-link-left">
-                                    <i class="fa-brands fa-facebook"></i>
-                                    <span>Facebook</span>
-                                </div>
-                                <span style="font-size: 0.78rem; color: var(--text-muted);">Gian Cyril</span>
-                            </div>
-                        </div>
+                    <!-- Subtle Action Row -->
+                    <div class="hero-cta-row">
+                        <a href="#projects" class="btn-pill-ivory">
+                            <span>Selected Work</span>
+                            <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
+                        </a>
+                        <a href="#contact" class="btn-pill-outline">
+                            <span>Get in Touch</span>
+                        </a>
                     </div>
-                </div>
-
-                <!-- Contact Form Container -->
-                <div class="contact-form-container">
-                    <form id="contactForm">
-                        <div class="form-group">
-                            <label for="name" class="form-label">Your Name</label>
-                            <input type="text" id="name" name="name" class="form-input" placeholder=" " required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email" class="form-label">Your Email</label>
-                            <input type="email" id="email" name="email" class="form-input" placeholder=" " required>
-                        </div>
-                        <div class="form-group">
-                            <label for="message" class="form-label">Your Message</label>
-                            <textarea id="message" name="message" class="form-input" rows="6"
-                                placeholder="Tell me about your project or inquiry..." required></textarea>
-                        </div>
-                        <button type="submit" class="btn-submit">
-                            <i class="fa-regular fa-paper-plane"></i> Send Message
-                        </button>
-                    </form>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
+        <!-- 01 / Selected Work -->
+        <section class="section" id="projects">
+            <div class="container">
+                <div class="section-header-row">
+                    <div>
+                        <span class="meta-eyebrow">01 / SELECTED WORK</span>
+                        <h2 class="section-heading">Featured projects.</h2>
+                    </div>
+                    <p class="section-note">
+                        Flagship production systems alongside open-source AI agents, RAG pipelines, and full-stack
+                        tooling.
+                    </p>
+                </div>
+
+                <!-- Category Filter Tabs -->
+                <div class="project-tabs" id="projectTabs" role="tablist" aria-label="Project categories"></div>
+
+                <!-- Structured Horizontal Project Rows with Thumbnails -->
+                <div class="projects-list" id="projectsGrid" role="tabpanel" aria-live="polite"></div>
+
+                <noscript>
+                    <p class="section-note">Enable JavaScript to browse projects, or visit
+                        <a href="https://github.com/Giancyril?tab=repositories" class="inline-link">GitHub</a>.
+                    </p>
+                </noscript>
+
+                <div class="projects-actions">
+                    <button class="btn-pill-outline" id="projectsShowMore" type="button" hidden></button>
+                    <a href="https://github.com/Giancyril?tab=repositories" target="_blank" rel="noopener noreferrer"
+                        class="btn-pill-outline">
+                        <i class="fa-brands fa-github" aria-hidden="true"></i>
+                        <span>All Repositories on GitHub</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 02 / About & Engineering Philosophy -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="split-about">
+                    <div class="split-about-left">
+                        <div class="sticky-col">
+                            <span class="meta-eyebrow">02 / ABOUT</span>
+                            <h2 class="section-heading">From idea to production.</h2>
+                            <p class="section-note">
+                                BSIT graduate from Northern Bukidnon State College shipping real-world campus,
+                                enterprise, and AI-powered systems with automated testing, guardrails, and clean
+                                architecture.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="split-about-right">
+                        <div class="pillar-list">
+                            <article class="pillar-item">
+                                <div class="pillar-head">
+                                    <span class="mono-idx">01.</span>
+                                    <h3 class="pillar-title">Systems-First Engineering</h3>
+                                </div>
+                                <p class="pillar-desc">
+                                    Building clean, maintainable architectures across React and Next.js frontends and
+                                    FastAPI, Node.js, and PostgreSQL backends—backed by strict validation, auth
+                                    security, and CI test suites.
+                                </p>
+                            </article>
+
+                            <article class="pillar-item">
+                                <div class="pillar-head">
+                                    <span class="mono-idx">02.</span>
+                                    <h3 class="pillar-title">Practical AI &amp; Agentic Workflows</h3>
+                                </div>
+                                <p class="pillar-desc">
+                                    Shipping grounded RAG pipelines, LangGraph multi-agent orchestration, function
+                                    calling, and real-time telemetry with verifiable citations and human-in-the-loop
+                                    safeguards.
+                                </p>
+                            </article>
+
+                            <article class="pillar-item">
+                                <div class="pillar-head">
+                                    <span class="mono-idx">03.</span>
+                                    <h3 class="pillar-title">Product &amp; UI Craft</h3>
+                                </div>
+                                <p class="pillar-desc">
+                                    Combining full-stack engineering with UI/UX design precision in Figma to deliver
+                                    fast, accessible, design-system-driven web interfaces.
+                                </p>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03 / Capabilities & Technical Stack -->
+        <section class="section" id="skills">
+            <div class="container">
+                <div class="section-header-row">
+                    <div>
+                        <span class="meta-eyebrow">03 / CAPABILITIES &amp; STACK</span>
+                        <h2 class="section-heading">Engineering disciplines.</h2>
+                    </div>
+                    <p class="section-note">
+                        End-to-end execution across agentic AI systems, full-stack web architecture, telemetry, and
+                        interface craft.
+                    </p>
+                </div>
+
+                <!-- 01. - 04. Editorial Grid -->
+                <div class="capabilities-grid">
+                    <article class="capability-cell">
+                        <div class="capability-top">
+                            <span class="mono-idx">01.</span>
+                            <h3 class="capability-title">AI Agents &amp; RAG Engineering</h3>
+                        </div>
+                        <p class="capability-desc">
+                            LangGraph multi-agent workflows, Pinecone and hybrid BM25 vector search, LLM guardrails,
+                            tool calling, and production observability.
+                        </p>
+                        <span class="capability-tag">AGENTS &bull; RAG &bull; GUARDRAILS</span>
+                    </article>
+
+                    <article class="capability-cell">
+                        <div class="capability-top">
+                            <span class="mono-idx">02.</span>
+                            <h3 class="capability-title">Full-Stack Web Engineering</h3>
+                        </div>
+                        <p class="capability-desc">
+                            End-to-end TypeScript, React, Next.js, FastAPI, Node.js, and PostgreSQL/Prisma systems
+                            designed for clarity, security, and scale.
+                        </p>
+                        <span class="capability-tag">APIS &bull; DATABASES &bull; SCALE</span>
+                    </article>
+
+                    <article class="capability-cell">
+                        <div class="capability-top">
+                            <span class="mono-idx">03.</span>
+                            <h3 class="capability-title">Real-Time &amp; RFID Telemetry</h3>
+                        </div>
+                        <p class="capability-desc">
+                            WebSocket event streams, RFID occupancy tracking, hardware thermal monitoring, and live
+                            operational dashboards for campus and lab fleets.
+                        </p>
+                        <span class="capability-tag">WEBSOCKETS &bull; RFID &bull; TELEMETRY</span>
+                    </article>
+
+                    <article class="capability-cell">
+                        <div class="capability-top">
+                            <span class="mono-idx">04.</span>
+                            <h3 class="capability-title">UI/UX Design Systems</h3>
+                        </div>
+                        <p class="capability-desc">
+                            Responsive, accessible, editorial-grade interfaces translated cleanly from Figma systems
+                            into production frontend code.
+                        </p>
+                        <span class="capability-tag">DESIGN SYSTEMS &bull; SPEED &bull; CRAFT</span>
+                    </article>
+                </div>
+
+                <!-- Categorized Technical Stack Cards -->
+                <div class="stack-groups" aria-label="Technical stack by category">
+                    <div class="stack-group">
+                        <div class="stack-group-head">
+                            <span class="mono-idx">01.</span>
+                            <h3 class="stack-group-title">Frontend &amp; Interface</h3>
+                        </div>
+                        <div class="stack-pills">
+                            <span class="stack-pill"><img src="./img/typescript.svg" alt=""
+                                    loading="lazy">TypeScript</span>
+                            <span class="stack-pill"><img src="./img/javascript.svg" alt=""
+                                    loading="lazy">JavaScript</span>
+                            <span class="stack-pill"><img src="./img/react.svg" alt="" loading="lazy">React</span>
+                            <span class="stack-pill"><img src="./img/nextdotjs.svg" alt="" loading="lazy">Next.js</span>
+                            <span class="stack-pill"><i class="fa-solid fa-bolt" aria-hidden="true"></i>Vite</span>
+                            <span class="stack-pill"><img src="./img/tailwindcss.png" alt="" loading="lazy">Tailwind
+                                CSS</span>
+                            <span class="stack-pill"><img src="./img/redux.png" alt="" loading="lazy">Redux
+                                Toolkit</span>
+                            <span class="stack-pill"><img src="./img/electron.png" alt="" loading="lazy">Electron</span>
+                            <span class="stack-pill"><i class="fa-solid fa-chart-area"
+                                    aria-hidden="true"></i>Recharts</span>
+                            <span class="stack-pill"><img src="./img/figma.svg" alt="" loading="lazy">Figma</span>
+                        </div>
+                    </div>
+
+                    <div class="stack-group">
+                        <div class="stack-group-head">
+                            <span class="mono-idx">02.</span>
+                            <h3 class="stack-group-title">Backend &amp; Data</h3>
+                        </div>
+                        <div class="stack-pills">
+                            <span class="stack-pill"><img src="./img/fastapi.png" alt="" loading="lazy">FastAPI</span>
+                            <span class="stack-pill"><img src="./img/nodedotjs.svg" alt="" loading="lazy">Node.js</span>
+                            <span class="stack-pill"><img src="./img/express.png" alt="" loading="lazy">Express</span>
+                            <span class="stack-pill"><img src="./img/go.svg" alt="" loading="lazy">Go</span>
+                            <span class="stack-pill"><img src="./img/php.svg" alt="" loading="lazy">PHP</span>
+                            <span class="stack-pill"><i class="fa-solid fa-plug"
+                                    aria-hidden="true"></i>WebSockets</span>
+                            <span class="stack-pill"><i class="fa-solid fa-shield-halved"
+                                    aria-hidden="true"></i>Zod</span>
+                            <span class="stack-pill"><img src="./img/postgresql.svg" alt=""
+                                    loading="lazy">PostgreSQL</span>
+                            <span class="stack-pill"><img src="./img/prisma.png" alt="" loading="lazy">Prisma</span>
+                            <span class="stack-pill"><i class="fa-solid fa-database" aria-hidden="true"></i>SQLite
+                                (WAL)</span>
+                            <span class="stack-pill"><img src="./img/redis.svg" alt="" loading="lazy">Redis</span>
+                            <span class="stack-pill"><img src="./img/supabase.png" alt="" loading="lazy">Supabase</span>
+                            <span class="stack-pill"><img src="./img/mysql.svg" alt="" loading="lazy">MySQL</span>
+                            <span class="stack-pill"><img src="./img/elasticsearch.svg" alt=""
+                                    loading="lazy">Elasticsearch</span>
+                        </div>
+                    </div>
+
+                    <div class="stack-group">
+                        <div class="stack-group-head">
+                            <span class="mono-idx">03.</span>
+                            <h3 class="stack-group-title">AI &amp; Agents</h3>
+                        </div>
+                        <div class="stack-pills">
+                            <span class="stack-pill"><img src="./img/python.png" alt="" loading="lazy">Python</span>
+                            <span class="stack-pill"><img src="./img/langchain.png" alt="" loading="lazy">LangGraph /
+                                LangChain</span>
+                            <span class="stack-pill"><i class="fa-solid fa-wand-magic-sparkles"
+                                    aria-hidden="true"></i>Google Gemini API</span>
+                            <span class="stack-pill"><i class="fa-solid fa-robot" aria-hidden="true"></i>OpenAI
+                                API</span>
+                            <span class="stack-pill"><i class="fa-solid fa-vector-square"
+                                    aria-hidden="true"></i>Pinecone</span>
+                            <span class="stack-pill"><i class="fa-solid fa-magnifying-glass-chart"
+                                    aria-hidden="true"></i>Hybrid RAG (BM25 + RRF)</span>
+                            <span class="stack-pill"><img src="./img/pytorch.svg" alt="" loading="lazy">PyTorch</span>
+                            <span class="stack-pill"><img src="./img/scikitlearn.svg" alt=""
+                                    loading="lazy">Scikit-learn</span>
+                            <span class="stack-pill"><i class="fa-solid fa-microchip" aria-hidden="true"></i>ONNX /
+                                MediaPipe</span>
+                        </div>
+                    </div>
+
+                    <div class="stack-group">
+                        <div class="stack-group-head">
+                            <span class="mono-idx">04.</span>
+                            <h3 class="stack-group-title">DevOps, Testing &amp; Cloud</h3>
+                        </div>
+                        <div class="stack-pills">
+                            <span class="stack-pill"><i class="fa-solid fa-cubes" aria-hidden="true"></i>Turborepo &amp;
+                                pnpm</span>
+                            <span class="stack-pill"><img src="./img/docker.svg" alt="" loading="lazy">Docker</span>
+                            <span class="stack-pill"><img src="./img/kubernetes.svg" alt=""
+                                    loading="lazy">Kubernetes</span>
+                            <span class="stack-pill"><img src="./img/githubactions.svg" alt="" loading="lazy">GitHub
+                                Actions</span>
+                            <span class="stack-pill"><img src="./img/amazonwebservices.svg" alt=""
+                                    loading="lazy">AWS</span>
+                            <span class="stack-pill"><i class="fa-solid fa-cloud" aria-hidden="true"></i>Render</span>
+                            <span class="stack-pill"><i class="fa-solid fa-universal-access"
+                                    aria-hidden="true"></i>axe-core &amp; Lighthouse</span>
+                            <span class="stack-pill"><i class="fa-solid fa-vial" aria-hidden="true"></i>Pytest &amp;
+                                Vitest</span>
+                            <span class="stack-pill"><img src="./img/git.svg" alt="" loading="lazy">Git</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04 / Experience & Education -->
+        <section class="section" id="experience">
+            <div class="container">
+                <div class="section-header-row">
+                    <div>
+                        <span class="meta-eyebrow">04 / EXPERIENCE &amp; EDUCATION</span>
+                        <h2 class="section-heading">Background &amp; timeline.</h2>
+                    </div>
+                    <p class="section-note">
+                        Institutional systems engineering paired with independent full-stack and AI product delivery.
+                    </p>
+                </div>
+
+                <div class="timeline-list">
+                    <article class="timeline-row">
+                        <div class="timeline-main">
+                            <div class="timeline-role-line">
+                                <h3 class="timeline-role">Full-Stack &amp; AI Systems Engineer</h3>
+                                <span class="timeline-org">Independent / Freelance</span>
+                            </div>
+                            <p class="timeline-impact">
+                                Architected and shipped 8+ production full-stack and AI agent applications spanning
+                                RAG support agents, LangGraph autonomous developer workflows, and natural-language
+                                analytics platforms using TypeScript, Next.js, Python, FastAPI, and PostgreSQL.
+                            </p>
+                        </div>
+                        <div class="timeline-date">2023 &mdash; PRESENT</div>
+                    </article>
+
+                    <article class="timeline-row">
+                        <div class="timeline-main">
+                            <div class="timeline-role-line">
+                                <h3 class="timeline-role">Systems Engineering Intern (OJT)</h3>
+                                <span class="timeline-org">Student Affairs &amp; Services &bull; Northern Bukidnon State
+                                    College</span>
+                            </div>
+                            <p class="timeline-impact">
+                                Engineered and deployed production campus software—including SpotFound (AI-augmented
+                                Lost &amp; Found with OCR extraction, Redis masterlist caching, and indoor 3D maps) and
+                                operational records tooling—serving active students and administrative staff.
+                            </p>
+                        </div>
+                        <div class="timeline-date">2025 &mdash; 2026</div>
+                    </article>
+
+                    <article class="timeline-row">
+                        <div class="timeline-main">
+                            <div class="timeline-role-line">
+                                <h3 class="timeline-role">B.S. in Information Technology</h3>
+                                <span class="timeline-org">Northern Bukidnon State College &bull; Manolo Fortich,
+                                    PH</span>
+                            </div>
+                            <p class="timeline-impact">
+                                Focused on software engineering, database systems, distributed web architectures, and
+                                applied machine learning; built real-time lab telemetry (Vantry) and institutional
+                                workflow platforms.
+                            </p>
+                        </div>
+                        <div class="timeline-date">2022 &mdash; 2026</div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 05 / Minimalist Contact -->
+        <section class="section section-contact" id="contact">
+            <div class="container">
+                <div class="contact-layout">
+                    <div class="contact-left">
+                        <span class="meta-eyebrow">05 / CONTACT</span>
+                        <h2 class="contact-headline">
+                            Have a project or remote engineering role in mind?
+                        </h2>
+                        <p class="section-note">
+                            Open to full-time remote engineering roles, AI agent architecture engagements, and
+                            high-impact product builds.
+                        </p>
+
+                        <!-- Direct Email Copy -->
+                        <div class="email-block">
+                            <span class="meta-eyebrow">DIRECT EMAIL</span>
+                            <div class="copy-email-box">
+                                <span class="email-address" id="emailAddress">mijaresgiancyril@gmail.com</span>
+                                <button type="button" class="btn-copy-email" id="copyEmailBtn">
+                                    <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                                    <span>Copy</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Social / Direct Links -->
+                        <div class="contact-links">
+                            <a href="https://github.com/Giancyril" target="_blank" rel="noopener noreferrer"
+                                class="contact-link-row">
+                                <span class="contact-link-label">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i>
+                                    <span>GitHub</span>
+                                </span>
+                                <span class="contact-link-meta">github.com/Giancyril <i
+                                        class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
+                            </a>
+                            <a href="https://www.linkedin.com/in/gian-cyril-mijares/" target="_blank"
+                                rel="noopener noreferrer" class="contact-link-row">
+                                <span class="contact-link-label">
+                                    <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                                    <span>LinkedIn</span>
+                                </span>
+                                <span class="contact-link-meta">Connect <i
+                                        class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
+                            </a>
+                            <a href="Resume.png" target="_blank" rel="noopener noreferrer" class="contact-link-row">
+                                <span class="contact-link-label">
+                                    <i class="fa-regular fa-file-lines" aria-hidden="true"></i>
+                                    <span>Resume</span>
+                                </span>
+                                <span class="contact-link-meta">Download <i
+                                        class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-right">
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="name" class="form-label">NAME</label>
+                                <input type="text" id="name" name="name" class="form-input"
+                                    placeholder="Your name or organization" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email" class="form-label">EMAIL</label>
+                                <input type="email" id="email" name="email" class="form-input"
+                                    placeholder="you@company.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message" class="form-label">MESSAGE</label>
+                                <textarea id="message" name="message" class="form-input" rows="5"
+                                    placeholder="Tell me about the role, system, or timeline..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn-pill-ivory btn-block">
+                                <span>Send Inquiry</span>
+                                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Minimalist Footer -->
     <footer class="footer">
-        <div class="container">
-            <p>© 2026 Gian Cyril Mijares. Designed & Built with Passion.</p>
+        <div class="container footer-inner">
+            <p class="footer-copy"><span class="serif-inline">&copy;2026</span> Gian Cyril Mijares</p>
+            <div class="footer-meta">
+                <span>CAGAYAN DE ORO, PH</span>
+                <span aria-hidden="true">&bull;</span>
+                <a href="#home" class="footer-top-link">Back to top &uarr;</a>
+            </div>
         </div>
     </footer>
 
     <!-- Toast Notification Container -->
-    <div class="toast-container" id="toastContainer"></div>
+    <div class="toast-container" id="toastContainer" aria-live="polite"></div>
 
     <!-- Scripts -->
     <script src="projects-data.js"></script>
